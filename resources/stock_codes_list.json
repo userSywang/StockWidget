@@ -7509,7 +7509,7 @@
   "sh600381": {
    "code": "sh600381",
    "market": "sh",
-   "name": "*ST春天",
+   "name": "青海春天",
    "category": "沪A"
   },
   "sh600382": {
@@ -13557,7 +13557,7 @@
   "sh603398": {
    "code": "sh603398",
    "market": "sh",
-   "name": "*ST沐邦",
+   "name": "ST沐邦",
    "category": "沪A"
   },
   "sh603399": {
@@ -16636,12 +16636,6 @@
    "code": "sh688120",
    "market": "sh",
    "name": "华海清科",
-   "category": "沪A"
-  },
-  "sh688121": {
-   "code": "sh688121",
-   "market": "sh",
-   "name": "*ST卓然",
    "category": "沪A"
   },
   "sh688122": {
@@ -41839,5 +41833,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-11-27 17:38:32"
+ "updated_at": "2026-11-30 20:28:34"
 }
