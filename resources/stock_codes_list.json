@@ -4086,6 +4086,12 @@
    "name": "国泰海通中证有色金属矿业主题ETF",
    "category": "沪基"
   },
+  "sh561860": {
+   "code": "sh561860",
+   "market": "sh",
+   "name": "大成中证银行ETF",
+   "category": "沪基"
+  },
   "sh561870": {
    "code": "sh561870",
    "market": "sh",
@@ -19698,6 +19704,12 @@
    "name": "信诺维",
    "category": "沪A"
   },
+  "sh688845": {
+   "code": "sh688845",
+   "market": "sh",
+   "name": "傲拓科技",
+   "category": "沪A"
+  },
   "sh688981": {
    "code": "sh688981",
    "market": "sh",
@@ -21009,7 +21021,7 @@
   "sz000698": {
    "code": "sz000698",
    "market": "sz",
-   "name": "ST沈化",
+   "name": "沈阳化工",
    "category": "深A"
   },
   "sz000700": {
@@ -35367,7 +35379,7 @@
   "sz300366": {
    "code": "sz300366",
    "market": "sz",
-   "name": "ST创意",
+   "name": "创意信息",
    "category": "深A"
   },
   "sz300368": {
@@ -37071,7 +37083,7 @@
   "sz300663": {
    "code": "sz300663",
    "market": "sz",
-   "name": "科蓝软件",
+   "name": "ST科蓝",
    "category": "深A"
   },
   "sz300664": {
@@ -41839,5 +41851,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-02 04:53:55"
+ "updated_at": "2026-12-03 09:21:31"
 }
