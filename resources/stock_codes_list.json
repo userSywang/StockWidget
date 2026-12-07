@@ -18324,12 +18324,6 @@
    "name": "三未信安",
    "category": "沪A"
   },
-  "sh688496": {
-   "code": "sh688496",
-   "market": "sh",
-   "name": "*ST清越",
-   "category": "沪A"
-  },
   "sh688498": {
    "code": "sh688498",
    "market": "sh",
@@ -41857,5 +41851,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-04 16:20:26"
+ "updated_at": "2026-12-07 20:57:48"
 }
