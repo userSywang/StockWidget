@@ -2994,6 +2994,12 @@
    "name": "汇添富中证港股通医疗主题ETF",
    "category": "沪基"
   },
+  "sh526020": {
+   "code": "sh526020",
+   "market": "sh",
+   "name": "华泰柏瑞恒生港股通汽车主题ETF",
+   "category": "沪基"
+  },
   "sh526030": {
    "code": "sh526030",
    "market": "sh",
@@ -4372,6 +4378,12 @@
    "code": "sh562600",
    "market": "sh",
    "name": "华夏中证全指医疗器械ETF",
+   "category": "沪基"
+  },
+  "sh562630": {
+   "code": "sh562630",
+   "market": "sh",
+   "name": "易方达中证全指通信设备ETF",
    "category": "沪基"
   },
   "sh562660": {
@@ -26922,12 +26934,6 @@
    "name": "湖南白银",
    "category": "深A"
   },
-  "sz002717": {
-   "code": "sz002717",
-   "market": "sz",
-   "name": "*ST岭南",
-   "category": "深A"
-  },
   "sz002718": {
    "code": "sz002718",
    "market": "sz",
@@ -41857,5 +41863,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-12 00:45:24"
+ "updated_at": "2026-12-15 03:59:53"
 }
