@@ -3420,6 +3420,12 @@
    "name": "前海开源中证全指食品ETF",
    "category": "沪基"
   },
+  "sh560430": {
+   "code": "sh560430",
+   "market": "sh",
+   "name": "中银证券中证A500ETF",
+   "category": "沪基"
+  },
   "sh560450": {
    "code": "sh560450",
    "market": "sh",
@@ -16713,7 +16719,7 @@
   "sh688130": {
    "code": "sh688130",
    "market": "sh",
-   "name": "晶华微",
+   "name": "*ST晶华",
    "category": "沪A"
   },
   "sh688131": {
@@ -24663,7 +24669,7 @@
   "sz002305": {
    "code": "sz002305",
    "market": "sz",
-   "name": "*ST南置",
+   "name": "ST南置",
    "category": "深A"
   },
   "sz002306": {
@@ -41863,5 +41869,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-15 03:59:53"
+ "updated_at": "2026-12-16 03:06:31"
 }
