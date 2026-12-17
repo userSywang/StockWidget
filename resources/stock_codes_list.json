@@ -4254,6 +4254,12 @@
    "name": "嘉实中证全指红利质量ETF",
    "category": "沪基"
   },
+  "sh562210": {
+   "code": "sh562210",
+   "market": "sh",
+   "name": "华宝中证光伏产业ETF",
+   "category": "沪基"
+  },
   "sh562300": {
    "code": "sh562300",
    "market": "sh",
@@ -29034,6 +29040,18 @@
    "name": "博时创业板电池ETF",
    "category": "深基"
   },
+  "sz158091": {
+   "code": "sz158091",
+   "market": "sz",
+   "name": "汇添富创业板电池ETF",
+   "category": "深基"
+  },
+  "sz158110": {
+   "code": "sz158110",
+   "market": "sz",
+   "name": "天弘中证全指通信设备ETF",
+   "category": "深基"
+  },
   "sz158900": {
    "code": "sz158900",
    "market": "sz",
@@ -32950,12 +32968,6 @@
    "code": "sz159892",
    "market": "sz",
    "name": "华夏恒生生物科技ETF(QDII)",
-   "category": "深基"
-  },
-  "sz159895": {
-   "code": "sz159895",
-   "market": "sz",
-   "name": "易方达中证物联网主题ETF",
    "category": "深基"
   },
   "sz159896": {
@@ -41875,5 +41887,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-16 18:15:55"
+ "updated_at": "2026-12-17 14:36:21"
 }
