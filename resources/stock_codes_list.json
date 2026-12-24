@@ -4224,6 +4224,12 @@
    "name": "华宝沪深300自由现金流ETF",
    "category": "沪基"
   },
+  "sh562100": {
+   "code": "sh562100",
+   "market": "sh",
+   "name": "永赢中证工程机械主题ETF",
+   "category": "沪基"
+  },
   "sh562110": {
    "code": "sh562110",
    "market": "sh",
@@ -4258,6 +4264,12 @@
    "code": "sh562210",
    "market": "sh",
    "name": "华宝中证光伏产业ETF",
+   "category": "沪基"
+  },
+  "sh562220": {
+   "code": "sh562220",
+   "market": "sh",
+   "name": "富国恒生A股电网设备ETF",
    "category": "沪基"
   },
   "sh562300": {
@@ -4426,6 +4438,12 @@
    "code": "sh562720",
    "market": "sh",
    "name": "天弘中证电网设备主题ETF",
+   "category": "沪基"
+  },
+  "sh562790": {
+   "code": "sh562790",
+   "market": "sh",
+   "name": "华宝中证新能源金属50ETF",
    "category": "沪基"
   },
   "sh562800": {
@@ -28788,6 +28806,18 @@
    "name": "易方达国证航天航空行业ETF",
    "category": "深基"
   },
+  "sz158015": {
+   "code": "sz158015",
+   "market": "sz",
+   "name": "银华中证全指红利质量ETF",
+   "category": "深基"
+  },
+  "sz158016": {
+   "code": "sz158016",
+   "market": "sz",
+   "name": "嘉实中证工业有色金属主题ETF",
+   "category": "深基"
+  },
   "sz158017": {
    "code": "sz158017",
    "market": "sz",
@@ -29062,6 +29092,12 @@
    "code": "sz158091",
    "market": "sz",
    "name": "汇添富创业板电池ETF",
+   "category": "深基"
+  },
+  "sz158109": {
+   "code": "sz158109",
+   "market": "sz",
+   "name": "南方创业板成长ETF",
    "category": "深基"
   },
   "sz158110": {
@@ -41911,5 +41947,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-23 15:07:54"
+ "updated_at": "2026-12-24 15:02:29"
 }
