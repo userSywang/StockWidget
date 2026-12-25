@@ -4440,6 +4440,12 @@
    "name": "天弘中证电网设备主题ETF",
    "category": "沪基"
   },
+  "sh562730": {
+   "code": "sh562730",
+   "market": "sh",
+   "name": "富国中证全指软件ETF",
+   "category": "沪基"
+  },
   "sh562790": {
    "code": "sh562790",
    "market": "sh",
@@ -9543,7 +9549,7 @@
   "sh600807": {
    "code": "sh600807",
    "market": "sh",
-   "name": "济高发展",
+   "name": "ST高发",
    "category": "沪A"
   },
   "sh600808": {
@@ -19698,6 +19704,12 @@
    "name": "泰金新能",
    "category": "沪A"
   },
+  "sh688815": {
+   "code": "sh688815",
+   "market": "sh",
+   "name": "羲禾科技",
+   "category": "沪A"
+  },
   "sh688816": {
    "code": "sh688816",
    "market": "sh",
@@ -26841,7 +26853,7 @@
   "sz002689": {
    "code": "sz002689",
    "market": "sz",
-   "name": "ST远智",
+   "name": "远大智能",
    "category": "深A"
   },
   "sz002690": {
@@ -41947,5 +41959,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-24 15:02:29"
+ "updated_at": "2026-12-25 15:04:51"
 }
