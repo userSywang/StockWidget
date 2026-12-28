@@ -846,6 +846,12 @@
    "name": "国联安半导体ETF",
    "category": "沪基"
   },
+  "sh512490": {
+   "code": "sh512490",
+   "market": "sh",
+   "name": "华安中证红利低波动100ETF",
+   "category": "沪基"
+  },
   "sh512500": {
    "code": "sh512500",
    "market": "sh",
@@ -1420,6 +1426,12 @@
    "code": "sh513780",
    "market": "sh",
    "name": "景顺长城中证港股通创新药ETF",
+   "category": "沪基"
+  },
+  "sh513790": {
+   "code": "sh513790",
+   "market": "sh",
+   "name": "博时恒生港股通红利低波动ETF",
    "category": "沪基"
   },
   "sh513800": {
@@ -29070,6 +29082,12 @@
    "name": "广发中证红利低波动ETF",
    "category": "深基"
   },
+  "sz158077": {
+   "code": "sz158077",
+   "market": "sz",
+   "name": "广发中证港股通内地金融ETF",
+   "category": "深基"
+  },
   "sz158078": {
    "code": "sz158078",
    "market": "sz",
@@ -41959,5 +41977,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-25 15:04:51"
+ "updated_at": "2026-12-28 18:04:56"
 }
