@@ -5796,6 +5796,12 @@
    "name": "南方上证科创板综合ETF",
    "category": "沪基"
   },
+  "sh589670": {
+   "code": "sh589670",
+   "market": "sh",
+   "name": "华夏上证科创板新材料ETF",
+   "category": "沪基"
+  },
   "sh589680": {
    "code": "sh589680",
    "market": "sh",
@@ -12810,12 +12816,6 @@
    "name": "赛伍技术",
    "category": "沪A"
   },
-  "sh603213": {
-   "code": "sh603213",
-   "market": "sh",
-   "name": "镇洋发展",
-   "category": "沪A"
-  },
   "sh603214": {
    "code": "sh603214",
    "market": "sh",
@@ -16491,7 +16491,7 @@
   "sh688076": {
    "code": "sh688076",
    "market": "sh",
-   "name": "ST诺泰",
+   "name": "诺泰生物",
    "category": "沪A"
   },
   "sh688077": {
@@ -41983,5 +41983,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-29 15:58:13"
+ "updated_at": "2026-12-30 15:35:27"
 }
