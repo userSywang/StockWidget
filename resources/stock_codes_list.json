@@ -29130,6 +29130,18 @@
    "name": "汇添富创业板电池ETF",
    "category": "深基"
   },
+  "sz158092": {
+   "code": "sz158092",
+   "market": "sz",
+   "name": "招商创业板电池ETF",
+   "category": "深基"
+  },
+  "sz158102": {
+   "code": "sz158102",
+   "market": "sz",
+   "name": "南方中证细分化工产业主题ETF",
+   "category": "深基"
+  },
   "sz158109": {
    "code": "sz158109",
    "market": "sz",
@@ -41946,6 +41958,12 @@
    "name": "贝特利",
    "category": "深A"
   },
+  "sz301698": {
+   "code": "sz301698",
+   "market": "sz",
+   "name": "宇隆科技",
+   "category": "深A"
+  },
   "sz301699": {
    "code": "sz301699",
    "market": "sz",
@@ -41983,5 +42001,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-30 15:35:27"
+ "updated_at": "2026-12-31 15:39:06"
 }
