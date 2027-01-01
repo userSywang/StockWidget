@@ -6708,12 +6708,6 @@
    "name": "安通控股",
    "category": "沪A"
   },
-  "sh600180": {
-   "code": "sh600180",
-   "market": "sh",
-   "name": "*ST瑞茂",
-   "category": "沪A"
-  },
   "sh600182": {
    "code": "sh600182",
    "market": "sh",
@@ -13480,12 +13474,6 @@
    "code": "sh603358",
    "market": "sh",
    "name": "华达科技",
-   "category": "沪A"
-  },
-  "sh603359": {
-   "code": "sh603359",
-   "market": "sh",
-   "name": "*ST东珠",
    "category": "沪A"
   },
   "sh603360": {
@@ -42001,5 +41989,5 @@
    "category": "深A"
   }
  },
- "updated_at": "2026-12-31 15:39:06"
+ "updated_at": "2027-01-01 15:59:52"
 }
